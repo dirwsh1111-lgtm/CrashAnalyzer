@@ -15,10 +15,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract project
-        run: |
-          unzip -q CrashAnalyzerAndroid-phone-build.zip -d extracted
-          cp -R extracted/CrashAnalyzerAndroid-phone-build/. .
-
+        run: |cp -r extracted/. .
+          unzip -q CrashAnalyzerAndroid-phone-build.zip -d 
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
